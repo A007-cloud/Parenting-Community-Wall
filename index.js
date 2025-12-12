@@ -1,9 +1,12 @@
 const express = require("express");
 const connectDB = require("./db/connect");
 require("dotenv").config();
+const postsRouter = require("./routes/post");
 
 const app = express();
 app.use(express.json());
+
+app.use("/api/posts", postsRouter);
 
 const PORT = process.env.PORT;
 const MONGO_URL = process.env.MONGO_URL;
