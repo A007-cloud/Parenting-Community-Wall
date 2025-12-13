@@ -118,7 +118,7 @@ GET /api/posts/:id
 Create a `.env` file in the backend root:
 
 ```
-PORT=5000
+PORT=8080
 MONGO_URI=your_mongodb_connection_string
 ```
 
